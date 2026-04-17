@@ -1,0 +1,4033 @@
+.elementor-525 .elementor-element.elementor-element-24f33420 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 0px;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-24f33420:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-24f33420>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://basedzlurpee.vip/wp-content/uploads/2025/09/Clip-path-group-1-1-1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-525 .elementor-element.elementor-element-24f33420,
+.elementor-525 .elementor-element.elementor-element-24f33420::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-64f737f0 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --align-items: center;
+    --background-transition: 0.3s;
+    border-style: solid;
+    --border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    --border-top-width: 2px;
+    --border-right-width: 2px;
+    --border-bottom-width: 2px;
+    --border-left-width: 2px;
+    border-color: var( --e-global-color-text);
+    --border-color: var( --e-global-color-text);
+    --border-radius: 16px 16px 16px 16px;
+    box-shadow: 2px 5px 0px 0px #000000;
+    --margin-top: 30px;
+    --margin-bottom: 30px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 18px;
+    --padding-bottom: 18px;
+    --padding-left: 29px;
+    --padding-right: 29px;
+}
+
+.elementor-525 .elementor-element.elementor-element-64f737f0:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-64f737f0>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-64f737f0,
+.elementor-525 .elementor-element.elementor-element-64f737f0::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5f1ba3b7 {
+    --display: flex;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-widget-image .widget-image-caption {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-525 .elementor-element.elementor-element-13bf255c.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-13bf255c {
+    text-align: left;
+}
+
+.elementor-525 .elementor-element.elementor-element-13bf255c img {
+    width: 191px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7128b14b.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-7128b14b {
+    text-align: left;
+}
+
+.elementor-525 .elementor-element.elementor-element-7128b14b img {
+    width: 191px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7ee47ee7 {
+    --display: flex;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7ee47ee7.e-con {
+    --flex-grow: 0;
+    --flex-shrink: 0;
+}
+
+.elementor-widget-nav-menu .elementor-nav-menu .elementor-item {
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item {
+    color: var( --e-global-color-text);
+    fill: var( --e-global-color-text);
+}
+
+.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item:hover,
+.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item.elementor-item-active,
+.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item.highlighted,
+.elementor-widget-nav-menu .elementor-nav-menu--main .elementor-item:focus {
+    color: var( --e-global-color-accent);
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-widget-nav-menu .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item:before,
+.elementor-widget-nav-menu .elementor-nav-menu--main:not(.e--pointer-framed) .elementor-item:after {
+    background-color: var( --e-global-color-accent);
+}
+
+.elementor-widget-nav-menu .e--pointer-framed .elementor-item:before,
+.elementor-widget-nav-menu .e--pointer-framed .elementor-item:after {
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-widget-nav-menu {
+    --e-nav-menu-divider-color: var( --e-global-color-text);
+}
+
+.elementor-widget-nav-menu .elementor-nav-menu--dropdown .elementor-item,
+.elementor-widget-nav-menu .elementor-nav-menu--dropdown .elementor-sub-item {
+    font-family: var( --e-global-typography-accent-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-accent-font-weight);
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-menu-toggle {
+    margin: 0 auto;
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu .elementor-item {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item:hover,
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item.elementor-item-active,
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item.highlighted,
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item:focus {
+    color: #D40091;
+    fill: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item.elementor-item-active {
+    color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e {
+    --e-nav-menu-horizontal-menu-item-margin: calc( 0px / 2);
+}
+
+.elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main:not(.elementor-nav-menu--layout-horizontal) .elementor-nav-menu>li:not(:last-child) {
+    margin-bottom: 0px;
+}
+
+.elementor-widget-icon.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon.elementor-view-framed .elementor-icon,
+.elementor-widget-icon.elementor-view-default .elementor-icon {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon.elementor-view-framed .elementor-icon,
+.elementor-widget-icon.elementor-view-default .elementor-icon svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-35f2b221.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-35f2b221 .elementor-icon-wrapper {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-35f2b221.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-35f2b221.elementor-view-framed .elementor-icon,
+.elementor-525 .elementor-element.elementor-element-35f2b221.elementor-view-default .elementor-icon {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-35f2b221.elementor-view-framed .elementor-icon,
+.elementor-525 .elementor-element.elementor-element-35f2b221.elementor-view-default .elementor-icon svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-50e36251 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --justify-content: flex-end;
+    --gap: 18px 18px;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-widget-xpro-button .xpro-elementor-button .xpro-button-text {
+    font-family: var( --e-global-typography-accent-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-accent-font-weight);
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-15a1758b [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-15a1758b [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button {
+    color: var( --e-global-color-primary);
+    box-shadow: 3px 3px 0px 0px rgba(0, 0, 0, 0.3);
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #000000;
+    border-radius: 6px 6px 6px 6px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button svg {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button:focus {
+    color: #FFFFFF;
+    border-color: #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button:focus svg {
+    fill: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-media>i {
+    font-size: 23px;
+    color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-media>svg {
+    width: 23px;
+    fill: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-media {
+    min-width: 23px;
+    height: 58px;
+    width: 58px;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-8c11028 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-8c11028 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button {
+    color: var( --e-global-color-primary);
+    box-shadow: 3px 3px 0px 0px rgba(0, 0, 0, 0.3);
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #000000;
+    border-radius: 6px 6px 6px 6px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button svg {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button:focus {
+    color: #FFFFFF;
+    border-color: #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button:focus svg {
+    fill: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-media>i {
+    font-size: 23px;
+    color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-media>svg {
+    width: 23px;
+    fill: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-media {
+    min-width: 23px;
+    height: 58px;
+    width: 58px;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-32c172a9 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-32c172a9 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button {
+    color: #FFFFFF;
+    box-shadow: 3px 3px 0px 0px rgba(0, 0, 0, 0.3);
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: #000000;
+    border-radius: 6px 6px 6px 6px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button svg {
+    color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-47bd1b5f {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 236px 236px;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 110px;
+    --padding-bottom: 150px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-1d977d07 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-525 .elementor-element.elementor-element-78f289d0.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-78f289d0 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: "Burger Free", Sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7a19d094.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-7a19d094 .elementor-heading-title {
+    font-family: "reika", Sans-serif;
+    font-size: 200px;
+    font-weight: 400;
+    line-height: 240px;
+    letter-spacing: -2.7px;
+    -webkit-text-stroke-width: 5px;
+    stroke-width: 5px;
+    -webkit-text-stroke-color: #5c6bc0;
+    stroke: #5c6bc0;
+    text-shadow: 0px 10px 0px #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-430561fb.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-430561fb .elementor-heading-title {
+    font-family: "reika", Sans-serif;
+    font-size: 200px;
+    font-weight: 400;
+    line-height: 240px;
+    letter-spacing: -2.7px;
+    -webkit-text-stroke-width: 5px;
+    stroke-width: 5px;
+    -webkit-text-stroke-color: #5c6bc0;
+    stroke: #5c6bc0;
+    text-shadow: 0px 5px 0px #5c6bc0;
+}
+
+.elementor-widget-text-editor {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap,
+.elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-7fa6dbdf.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-7fa6dbdf>.elementor-widget-container {
+    border-style: solid;
+    border-width: 0px 0px 1px 0px;
+    border-color: #00000014;
+}
+
+.elementor-525 .elementor-element.elementor-element-7fa6dbdf {
+    color: #FFFFFF;
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.elementor-525 .elementor-element.elementor-element-27063959.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-27063959 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: "Pinky Blues", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-483023c6 .ctc-block-copy {
+    background-color: #FFFFFF;
+    padding: 20px 24px 20px 24px;
+    border-radius: 12px 12px 12px 12px;
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 2.88px;
+    color: var( --e-global-color-text);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px rgba(0, 0, 0, 0.97);
+}
+
+.elementor-525 .elementor-element.elementor-element-483023c6 .ctc-block-copy:hover {
+    background-color: #77FE00;
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-483023c6.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-483023c6 .ctc-with-icon {
+    gap: 110px;
+}
+
+.elementor-525 .elementor-element.elementor-element-483023c6 .ctc-block-copy svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-483023c6 .ctc-block-copy:hover svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-block-copy {
+    background-color: #FFFFFF;
+    padding: 20px 24px 20px 24px;
+    border-radius: 12px 12px 12px 12px;
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 2.88px;
+    color: var( --e-global-color-text);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px rgba(0, 0, 0, 0.97);
+}
+
+.elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-block-copy:hover {
+    background-color: #77FE00;
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5a4f9323.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-with-icon {
+    gap: 310px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-block-copy svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-block-copy:hover svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-widget-divider {
+    --divider-color: var( --e-global-color-secondary);
+}
+
+.elementor-widget-divider .elementor-divider__text {
+    color: var( --e-global-color-secondary);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-secondary-font-weight);
+}
+
+.elementor-widget-divider.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-secondary);
+}
+
+.elementor-widget-divider.elementor-view-framed .elementor-icon,
+.elementor-widget-divider.elementor-view-default .elementor-icon {
+    color: var( --e-global-color-secondary);
+    border-color: var( --e-global-color-secondary);
+}
+
+.elementor-widget-divider.elementor-view-framed .elementor-icon,
+.elementor-widget-divider.elementor-view-default .elementor-icon svg {
+    fill: var( --e-global-color-secondary);
+}
+
+.elementor-525 .elementor-element.elementor-element-3ebc117c {
+    --divider-border-style: solid;
+    --divider-color: #00000014;
+    --divider-border-width: 1px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3ebc117c.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-3ebc117c .elementor-divider-separator {
+    width: 100%;
+}
+
+.elementor-525 .elementor-element.elementor-element-3ebc117c .elementor-divider {
+    padding-block-start: 15px;
+    padding-block-end: 15px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5a33a218 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: 12px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-44ba6562 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-44ba6562 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button {
+    color: var( --e-global-color-primary);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button svg {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-49938280 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-49938280 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-align-icon-right .xpro-elementor-button-media {
+    margin-left: 16px;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-align-icon-left .xpro-elementor-button-media {
+    margin-right: 16px;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button:focus {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-media>i {
+    font-size: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-media>svg {
+    width: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-media {
+    min-width: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-27c52101 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-196f792e>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-196f792e.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-d71cb7e {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-13886bb3.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-13886bb3 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: "Pinky Blues", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-block-copy {
+    background-color: #FFFFFF;
+    padding: 20px 24px 20px 24px;
+    border-radius: 12px 12px 12px 12px;
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 2.88px;
+    color: var( --e-global-color-text);
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px rgba(0, 0, 0, 0.97);
+}
+
+.elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-block-copy:hover {
+    background-color: #77FE00;
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-3e5e0d42.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-with-icon {
+    gap: 310px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-block-copy svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-block-copy:hover svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-1ca04950 {
+    --divider-border-style: solid;
+    --divider-color: #00000014;
+    --divider-border-width: 1px;
+}
+
+.elementor-525 .elementor-element.elementor-element-1ca04950.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-1ca04950 .elementor-divider-separator {
+    width: 100%;
+}
+
+.elementor-525 .elementor-element.elementor-element-1ca04950 .elementor-divider {
+    padding-block-start: 15px;
+    padding-block-end: 15px;
+}
+
+.elementor-525 .elementor-element.elementor-element-121ea9f5 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: 12px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-51d6f636 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-51d6f636 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button {
+    color: var( --e-global-color-primary);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button svg {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-24e25433 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-24e25433 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-align-icon-right .xpro-elementor-button-media {
+    margin-left: 16px;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-align-icon-left .xpro-elementor-button-media {
+    margin-right: 16px;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button:focus {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-media>i {
+    font-size: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-media>svg {
+    width: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-media {
+    min-width: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3788c5a3 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: -20px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    --z-index: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e903600 {
+    --e-image-carousel-slides-to-show: 8;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e903600>.elementor-widget-container {
+    --e-transform-rotateZ: -1.29deg;
+    background-color: var( --e-global-color-primary);
+    margin: 0px -50px 0px -50px;
+    padding: 40px 0px 40px 0px;
+    box-shadow: 0px 7px 0px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e903600.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e903600 .swiper-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-2a2ca06d {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 0px;
+    --background-transition: 0.3s;
+    --margin-top: -25px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 155px;
+    --padding-bottom: 155px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    --z-index: 0;
+}
+
+.elementor-525 .elementor-element.elementor-element-2a2ca06d:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-2a2ca06d>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://basedzlurpee.vip/wp-content/uploads/2025/09/Vector-1-1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-525 .elementor-element.elementor-element-2a2ca06d,
+.elementor-525 .elementor-element.elementor-element-2a2ca06d::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-4a6fe85f {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 68px 68px;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 100px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3bc69469 {
+    --display: flex;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3382f5bb.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-3382f5bb img {
+    max-width: 500px;
+}
+
+.elementor-525 .elementor-element.elementor-element-42652e.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-42652e .elementor-wrapper {
+    --video-aspect-ratio: 1.5;
+}
+
+.elementor-525 .elementor-element.elementor-element-2d41c6d {
+    --display: flex;
+    --justify-content: center;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-536dd532.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-536dd532 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: "Burger Free", Sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7e8cb0b4.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-7e8cb0b4 .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 85px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 6px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-341fd37c.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-341fd37c .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 85px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 3px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-5fc12999>.elementor-widget-container {
+    margin: 20px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5fc12999.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5fc12999 {
+    color: #FFFFFF;
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-41da3650 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-41da3650 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650>.elementor-widget-container {
+    margin: 20px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 {
+    z-index: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button {
+    color: var( --e-global-color-primary);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button svg {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-400ca708>.elementor-widget-container {
+    margin: -80px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-400ca708 {
+    z-index: 0;
+}
+
+.elementor-525 .elementor-element.elementor-element-400ca708.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-4a4be0ca {
+    --display: flex;
+    --gap: 80px 80px;
+    --background-transition: 0.3s;
+    --margin-top: 80px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-30af0169.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-30af0169 {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-30af0169 .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 6px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-1593a79b.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-1593a79b {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-1593a79b .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 3px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c8b6b92 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 0px;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-6296e800 {
+    --display: flex;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-574a4099.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-widget-icon-box.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box.elementor-view-framed .elementor-icon,
+.elementor-widget-icon-box.elementor-view-default .elementor-icon {
+    fill: var( --e-global-color-primary);
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box .elementor-icon-box-title {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon-box .elementor-icon-box-title,
+.elementor-widget-icon-box .elementor-icon-box-title a {
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-icon-box .elementor-icon-box-description {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-525 .elementor-element.elementor-element-b89cc00>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-525 .elementor-element.elementor-element-b89cc00.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title {
+    margin-bottom: 20px;
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title,
+.elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title a {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-description {
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 39px;
+}
+
+.elementor-525 .elementor-element.elementor-element-1d816f6c {
+    --display: flex;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7aaf686b.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-e8fe558>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-525 .elementor-element.elementor-element-e8fe558.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title {
+    margin-bottom: 20px;
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title,
+.elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title a {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-description {
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 39px;
+}
+
+.elementor-525 .elementor-element.elementor-element-f978b7e {
+    --display: flex;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-646e7d44.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-66bc8a1f>.elementor-widget-container {
+    padding: 0px 50px 0px 50px;
+}
+
+.elementor-525 .elementor-element.elementor-element-66bc8a1f.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title {
+    margin-bottom: 20px;
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title,
+.elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title a {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-description {
+    font-family: "Pragati Narrow", Sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 39px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5ce691f4 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --background-transition: 0.3s;
+    --margin-top: -40px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    --z-index: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-1bf8456a {
+    --e-image-carousel-slides-to-show: 8;
+}
+
+.elementor-525 .elementor-element.elementor-element-1bf8456a>.elementor-widget-container {
+    --e-transform-rotateZ: -2.88deg;
+    background-color: var( --e-global-color-primary);
+    margin: 0px -50px 0px -50px;
+    padding: 40px 0px 40px 0px;
+    box-shadow: 0px 7px 0px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-1bf8456a.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-1bf8456a .swiper-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-675fa979 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --gap: 30px 30px;
+    --background-transition: 0.3s;
+    --margin-top: -85px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 150px;
+    --padding-bottom: 30px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-675fa979:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-675fa979>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://basedzlurpee.vip/wp-content/uploads/2025/09/Vector-1-1.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-525 .elementor-element.elementor-element-675fa979,
+.elementor-525 .elementor-element.elementor-element-675fa979::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-527bff34 {
+    --display: flex;
+    --gap: 110px 110px;
+    --background-transition: 0.3s;
+    --margin-top: 100px;
+    --margin-bottom: 100px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-widget-gallery .elementor-gallery-item__title {
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-gallery .elementor-gallery-item__description {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-widget-gallery {
+    --galleries-title-color-normal: var( --e-global-color-primary);
+    --galleries-title-color-hover: var( --e-global-color-secondary);
+    --galleries-pointer-bg-color-hover: var( --e-global-color-accent);
+    --gallery-title-color-active: var( --e-global-color-secondary);
+    --galleries-pointer-bg-color-active: var( --e-global-color-accent);
+}
+
+.elementor-widget-gallery .elementor-gallery-title {
+    font-family: var( --e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var( --e-global-typography-primary-font-weight);
+}
+
+.elementor-525 .elementor-element.elementor-element-14b3135e .e-gallery-item:hover .elementor-gallery-item__overlay,
+.elementor-525 .elementor-element.elementor-element-14b3135e .e-gallery-item:focus .elementor-gallery-item__overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.elementor-525 .elementor-element.elementor-element-14b3135e.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-14b3135e {
+    --image-border-color: #5c6bc0;
+    --image-border-width: 4px;
+    --image-transition-duration: 800ms;
+    --overlay-transition-duration: 800ms;
+    --content-text-align: center;
+    --content-padding: 20px;
+    --content-transition-duration: 800ms;
+    --content-transition-delay: 800ms;
+}
+
+.elementor-525 .elementor-element.elementor-element-17f45b69 {
+    --display: grid;
+    --e-con-grid-template-columns: repeat(3, 1fr);
+    --e-con-grid-template-rows: repeat(1, 1fr);
+    --grid-auto-flow: row;
+    --background-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-54153d3c {
+    --display: flex;
+    --align-items: center;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --background-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-43d9fcec.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-43d9fcec .elementor-wrapper {
+    --video-aspect-ratio: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-5da178a0 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-5da178a0 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #FFA737;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-align-icon-right .xpro-elementor-button-media {
+    margin-left: 16px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-align-icon-left .xpro-elementor-button-media {
+    margin-right: 16px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button:focus {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-media>i {
+    font-size: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-media>svg {
+    width: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-media {
+    min-width: 34px;
+}
+
+.elementor-525 .elementor-element.elementor-element-7dbd4544 {
+    --display: flex;
+    --align-items: center;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --background-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-3a267746.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-3a267746 .elementor-wrapper {
+    --video-aspect-ratio: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-7e5c30a2 {
+    --display: flex;
+    --align-items: center;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --background-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-79a498ae.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-79a498ae .elementor-wrapper {
+    --video-aspect-ratio: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-1a44d857 {
+    --display: flex;
+    --gap: 110px 110px;
+    --background-transition: 0.3s;
+    --margin-top: 00px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e25d1e9>.elementor-widget-container {
+    margin: -50px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e25d1e9.elementor-element {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e25d1e9.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e25d1e9 {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-1e25d1e9 .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 6px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-2e57796a {
+    --display: grid;
+    --e-con-grid-template-columns: repeat(3, 1fr);
+    --e-con-grid-template-rows: repeat(1, 1fr);
+    --grid-auto-flow: row;
+    --background-transition: 0.3s;
+    --margin-top: -70px;
+    --margin-bottom: 250px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-176d7d90 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-176d7d90 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button:focus {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button:focus {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #FFFFFF;
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-33c546c3 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-33c546c3 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button:focus {
+    color: var( --e-global-color-text);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-5328ab19.elementor-element {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-5328ab19.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5328ab19 {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-5328ab19 .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 3px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-26567518 {
+    --display: flex;
+    --gap: 30px 30px;
+    --background-transition: 0.3s;
+    border-style: solid;
+    --border-style: solid;
+    border-width: 5px 5px 5px 5px;
+    --border-top-width: 5px;
+    --border-right-width: 5px;
+    --border-bottom-width: 5px;
+    --border-left-width: 5px;
+    border-color: var( --e-global-color-text);
+    --border-color: var( --e-global-color-text);
+    --border-radius: 68px 68px 68px 68px;
+    --margin-top: 30px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 40px;
+    --padding-bottom: 40px;
+    --padding-left: 40px;
+    --padding-right: 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-26567518:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-26567518>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-26567518,
+.elementor-525 .elementor-element.elementor-element-26567518::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-787a9b2d {
+    width: var( --container-widget-width, 450px);
+    max-width: 450px;
+    --container-widget-width: 450px;
+    --container-widget-flex-grow: 0;
+}
+
+.elementor-525 .elementor-element.elementor-element-787a9b2d>.elementor-widget-container {
+    margin: -70% 0% 0% 0%;
+}
+
+.elementor-525 .elementor-element.elementor-element-787a9b2d.elementor-element {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-787a9b2d.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-9757e91 {
+    --display: flex;
+    --gap: 40px 40px;
+    --background-transition: 0.3s;
+    border-style: solid;
+    --border-style: solid;
+    border-width: 5px 5px 5px 5px;
+    --border-top-width: 5px;
+    --border-right-width: 5px;
+    --border-bottom-width: 5px;
+    --border-left-width: 5px;
+    border-color: var( --e-global-color-text);
+    --border-color: var( --e-global-color-text);
+    --border-radius: 68px 68px 68px 68px;
+    --margin-top: -30px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 100px;
+    --padding-bottom: 100px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-9757e91:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-9757e91>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #D40091;
+    background-image: url("https://basedzlurpee.vip/wp-content/uploads/2025/09/Clip-path-group-1-1-1.png");
+    background-position: center right;
+    background-repeat: no-repeat;
+}
+
+.elementor-525 .elementor-element.elementor-element-9757e91,
+.elementor-525 .elementor-element.elementor-element-9757e91::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-1d25d957 {
+    width: var( --container-widget-width, 20%);
+    max-width: 20%;
+    --container-widget-width: 20%;
+    --container-widget-flex-grow: 0;
+}
+
+.elementor-525 .elementor-element.elementor-element-1d25d957.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5f3dde6f.elementor-element {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-5f3dde6f.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-5f3dde6f {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-5f3dde6f .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 85px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 6px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-7bdefee.elementor-element {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-7bdefee.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-7bdefee {
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-7bdefee .elementor-heading-title {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 85px;
+    font-weight: 400;
+    line-height: 85px;
+    letter-spacing: -2px;
+    -webkit-text-stroke-width: 3px;
+    stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+    stroke: #000;
+    text-shadow: 0px 3px 0px #000000;
+}
+
+.elementor-525 .elementor-element.elementor-element-6148eea0 {
+    width: var( --container-widget-width, 43%);
+    max-width: 43%;
+    --container-widget-width: 43%;
+    --container-widget-flex-grow: 0;
+    text-align: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-6148eea0.elementor-element {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-6148eea0.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-6148eea0 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: "Burger Free", Sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 38px;
+    text-shadow: 1px 1px 0px #2F388E;
+}
+
+.elementor-525 .elementor-element.elementor-element-594d13eb {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --justify-content: center;
+    --align-items: center;
+    --gap: 18px 18px;
+    --background-transition: 0.3s;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-594d13eb.e-con {
+    --align-self: center;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-media>i {
+    font-size: 23px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-media>svg {
+    width: 23px;
+}
+
+.elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-media {
+    min-width: 23px;
+    height: 58px;
+    width: 58px;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-491eac89 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-491eac89 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button {
+    color: var( --e-global-color-text);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button svg {
+    color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-media>i {
+    font-size: 23px;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-media>svg {
+    width: 23px;
+}
+
+.elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-media {
+    min-width: 23px;
+    height: 58px;
+    width: 58px;
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-skewFill:before,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-flipSlide::before {
+    background-color: #5c6bc0;
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-animation-none:hover,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-button-2d-animation:hover,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-button-bg-animation::before,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-bubbleFromDown::before,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-bubbleFromDown::after,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-bubbleFromCenter::before,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-bubbleFromCenter::after,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-flipSlide,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 [class*=xpro-elementor-button-hover-style-underline]:hover,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-hover-style-skewFill,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button-animation-none:focus,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-button-2d-animation:focus,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 [class*=xpro-elementor-button-focus-style-underline]:focus {
+    background-color: #77FE00;
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button .xpro-button-text {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button {
+    color: var( --e-global-color-primary);
+    box-shadow: 0px 6px 0px 0px #000000;
+    border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    border-color: var( --e-global-color-text);
+    border-radius: 12px 12px 12px 12px;
+    padding: 20px 40px 20px 40px;
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button svg {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button:hover,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button:focus {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-text);
+}
+
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button:hover svg,
+.elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button:focus svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-71dfec26 {
+    width: var( --container-widget-width, 20%);
+    max-width: 20%;
+    --container-widget-width: 20%;
+    --container-widget-flex-grow: 0;
+    bottom: 125px;
+}
+
+body:not(.rtl) .elementor-525 .elementor-element.elementor-element-71dfec26 {
+    right: -130px;
+}
+
+body.rtl .elementor-525 .elementor-element.elementor-element-71dfec26 {
+    left: -130px;
+}
+
+.elementor-525 .elementor-element.elementor-element-71dfec26.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-78ac6c41 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --justify-content: space-between;
+    --align-items: center;
+    --background-transition: 0.3s;
+    border-style: solid;
+    --border-style: solid;
+    border-width: 2px 2px 2px 2px;
+    --border-top-width: 2px;
+    --border-right-width: 2px;
+    --border-bottom-width: 2px;
+    --border-left-width: 2px;
+    border-color: var( --e-global-color-text);
+    --border-color: var( --e-global-color-text);
+    --border-radius: 16px 16px 16px 16px;
+    box-shadow: 2px 5px 0px 0px #000000;
+    --margin-top: 30px;
+    --margin-bottom: 30px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 18px;
+    --padding-bottom: 18px;
+    --padding-left: 29px;
+    --padding-right: 29px;
+}
+
+.elementor-525 .elementor-element.elementor-element-78ac6c41:not(.elementor-motion-effects-element-type-background),
+.elementor-525 .elementor-element.elementor-element-78ac6c41>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-525 .elementor-element.elementor-element-78ac6c41,
+.elementor-525 .elementor-element.elementor-element-78ac6c41::before {
+    --border-transition: 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-532c2435.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-532c2435 {
+    text-align: left;
+}
+
+.elementor-525 .elementor-element.elementor-element-532c2435 img {
+    width: 191px;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu .elementor-item {
+    font-family: "Burger Free", Sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item:hover,
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item.elementor-item-active,
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item.highlighted,
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item:focus {
+    color: #D40091;
+    fill: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item.elementor-item-active {
+    color: #D40091;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item {
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297 {
+    --e-nav-menu-horizontal-menu-item-margin: calc( 0px / 2);
+}
+
+.elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main:not(.elementor-nav-menu--layout-horizontal) .elementor-nav-menu>li:not(:last-child) {
+    margin-bottom: 0px;
+}
+
+.elementor-525 .elementor-element.elementor-element-18b7f7ad.elementor-element {
+    --flex-grow: 0;
+    --flex-shrink: 1;
+}
+
+.elementor-525 .elementor-element.elementor-element-18b7f7ad.xpro-widget-bg-overlay>.elementor-widget-container:before {
+    transition: background 0.3s;
+}
+
+.elementor-525 .elementor-element.elementor-element-18b7f7ad .elementor-heading-title {
+    color: var( --e-global-color-text);
+    font-family: "Burger Free", Sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+body.elementor-page-525:not(.elementor-motion-effects-element-type-background),
+body.elementor-page-525>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #5c6bc0;
+}
+
+@media(min-width:768px) {
+    .elementor-525 .elementor-element.elementor-element-24f33420 {
+        --content-width: 1620px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5f1ba3b7 {
+        --width: 20%;
+    }
+    .elementor-525 .elementor-element.elementor-element-7ee47ee7 {
+        --width: 55%;
+    }
+    .elementor-525 .elementor-element.elementor-element-50e36251 {
+        --width: 25%;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d977d07 {
+        --width: 50%;
+    }
+    .elementor-525 .elementor-element.elementor-element-27c52101 {
+        --width: 55%;
+    }
+    .elementor-525 .elementor-element.elementor-element-d71cb7e {
+        --width: 55%;
+    }
+    .elementor-525 .elementor-element.elementor-element-2a2ca06d {
+        --content-width: 1820px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3bc69469 {
+        --width: 55%;
+    }
+    .elementor-525 .elementor-element.elementor-element-2d41c6d {
+        --width: 50%;
+    }
+    .elementor-525 .elementor-element.elementor-element-4a4be0ca {
+        --content-width: 1620px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5ce691f4 {
+        --width: 105%;
+    }
+    .elementor-525 .elementor-element.elementor-element-675fa979 {
+        --content-width: 1620px;
+    }
+    .elementor-525 .elementor-element.elementor-element-594d13eb {
+        --width: 100%;
+    }
+}
+
+@media(max-width:1150px) and (min-width:768px) {
+    .elementor-525 .elementor-element.elementor-element-5f1ba3b7 {
+        --width: 20%;
+    }
+    .elementor-525 .elementor-element.elementor-element-7ee47ee7 {
+        --width: 10%;
+    }
+    .elementor-525 .elementor-element.elementor-element-50e36251 {
+        --width: 70%;
+    }
+    .elementor-525 .elementor-element.elementor-element-47bd1b5f {
+        --width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d977d07 {
+        --width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-27c52101 {
+        --width: 70%;
+    }
+    .elementor-525 .elementor-element.elementor-element-d71cb7e {
+        --width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-3bc69469 {
+        --width: 75%;
+    }
+    .elementor-525 .elementor-element.elementor-element-2d41c6d {
+        --width: 100%;
+    }
+}
+
+@media(max-width:1500px) {
+    .elementor-525 .elementor-element.elementor-element-24f33420 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 50px;
+        --padding-right: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5929420e .elementor-nav-menu--main .elementor-item {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-47bd1b5f {
+        --align-items: center;
+        --container-widget-width: calc( ( 1 - var( --container-widget-flex-grow)) * 100%);
+        --gap: 172px 172px;
+    }
+    .elementor-525 .elementor-element.elementor-element-78f289d0 .elementor-heading-title {
+        font-size: 20px;
+        letter-spacing: 7px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7a19d094 .elementor-heading-title {
+        font-size: 175px;
+    }
+    .elementor-525 .elementor-element.elementor-element-430561fb .elementor-heading-title {
+        font-size: 175px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7fa6dbdf {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-483023c6 .ctc-with-icon {
+        gap: 55px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-with-icon {
+        gap: 138px;
+    }
+    .elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-media>i {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-media>svg {
+        width: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button-media {
+        min-width: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-with-icon {
+        gap: 138px;
+    }
+    .elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-media>i {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-media>svg {
+        width: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button-media {
+        min-width: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e903600>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-2a2ca06d {
+        --gap: 50px 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-536dd532 .elementor-heading-title {
+        font-size: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7e8cb0b4 .elementor-heading-title {
+        font-size: 60px;
+    }
+    .elementor-525 .elementor-element.elementor-element-341fd37c .elementor-heading-title {
+        font-size: 60px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5fc12999>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5fc12999 {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-41da3650>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-400ca708>.elementor-widget-container {
+        margin: -50px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-400ca708.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-400ca708 img {
+        width: 89px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4a4be0ca {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 50px;
+        --padding-right: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title {
+        margin-bottom: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title a {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-description {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title {
+        margin-bottom: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title a {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-description {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title {
+        margin-bottom: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title a {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-description {
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1bf8456a>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-675fa979 {
+        --padding-top: 220px;
+        --padding-bottom: 30px;
+        --padding-left: 50px;
+        --padding-right: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-527bff34 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-17f45b69 {
+        --grid-auto-flow: row;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-media>i {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-media>svg {
+        width: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button-media {
+        min-width: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1a44d857 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-2e57796a {
+        --grid-auto-flow: row;
+    }
+    .elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button .xpro-button-text {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-26567518 {
+        --margin-top: -100px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-787a9b2d {
+        --container-widget-width: 275px;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 275px);
+        max-width: 275px;
+    }
+    .elementor-525 .elementor-element.elementor-element-6148eea0 {
+        --container-widget-width: 55%;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 55%);
+        max-width: 55%;
+    }
+    body:not(.rtl) .elementor-525 .elementor-element.elementor-element-71dfec26 {
+        right: -90px;
+    }
+    body.rtl .elementor-525 .elementor-element.elementor-element-71dfec26 {
+        left: -90px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu .elementor-item {
+        font-size: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-18b7f7ad .elementor-heading-title {
+        font-size: 16px;
+    }
+}
+
+@media(max-width:1150px) {
+    .elementor-525 .elementor-element.elementor-element-24f33420:not(.elementor-motion-effects-element-type-background),
+    .elementor-525 .elementor-element.elementor-element-24f33420>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-position: center left;
+    }
+    .elementor-525 .elementor-element.elementor-element-7ee47ee7.e-con {
+        --order: 99999/* order end hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-35f2b221>.elementor-widget-container {
+        margin: 4px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-35f2b221 .elementor-icon-wrapper {
+        text-align: right;
+    }
+    .elementor-525 .elementor-element.elementor-element-35f2b221 .elementor-icon {
+        font-size: 30px;
+    }
+    .elementor-525 .elementor-element.elementor-element-35f2b221 .elementor-icon svg {
+        height: 30px;
+    }
+    .elementor-525 .elementor-element.elementor-element-50e36251 {
+        --justify-content: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-media>i {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-media>svg {
+        width: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-15a1758b .xpro-elementor-button-media {
+        min-width: 18px;
+        height: 40px;
+        width: 40px;
+    }
+    .elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-media>i {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-media>svg {
+        width: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-8c11028 .xpro-elementor-button-media {
+        min-width: 18px;
+        height: 40px;
+        width: 40px;
+    }
+    .elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button .xpro-button-text {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button {
+        padding: 10px 20px 10px 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-47bd1b5f {
+        --flex-direction: column;
+        --container-widget-width: 100%;
+        --container-widget-height: initial;
+        --container-widget-flex-grow: 0;
+        --container-widget-align-self: initial;
+        --flex-wrap-mobile: wrap;
+        --gap: 0px 0px;
+        --padding-top: 70px;
+        --padding-bottom: 70px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-78f289d0>.elementor-widget-container {
+        margin: 30px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-78f289d0.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-78f289d0 .elementor-heading-title {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7a19d094 {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-7a19d094 .elementor-heading-title {
+        font-size: 130px;
+        line-height: 1em;
+    }
+    .elementor-525 .elementor-element.elementor-element-430561fb {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-430561fb .elementor-heading-title {
+        font-size: 120px;
+        line-height: 1em;
+        -webkit-text-stroke-width: 2px;
+        stroke-width: 2px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7fa6dbdf>.elementor-widget-container {
+        border-width: 0px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7fa6dbdf {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-27063959.elementor-element {
+        --align-self: center;
+        --order: -99999/* order start hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-483023c6.elementor-element {
+        --align-self: center;
+        --order: -99999/* order start hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-483023c6 .ctc-with-icon {
+        gap: 250px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5a4f9323.elementor-element {
+        --align-self: center;
+        --order: -99999/* order start hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-with-icon {
+        gap: 250px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3ebc117c.elementor-element {
+        --order: -99999/* order start hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-3ebc117c .elementor-divider {
+        padding-block-start: 0px;
+        padding-block-end: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5a33a218 {
+        --justify-content: center;
+        --margin-top: 0px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5a33a218.e-con {
+        --order: -99999/* order start hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-13886bb3.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-with-icon {
+        gap: 150px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1ca04950 .elementor-divider {
+        padding-block-start: 0px;
+        padding-block-end: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-121ea9f5 {
+        --justify-content: center;
+        --margin-top: 0px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-121ea9f5.e-con {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e903600 {
+        --e-image-carousel-slides-to-show: 5;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e903600>.elementor-widget-container {
+        padding: 20px 0px 20px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-2a2ca06d {
+        --padding-top: 100px;
+        --padding-bottom: 100px;
+        --padding-left: 50px;
+        --padding-right: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4a6fe85f {
+        --flex-direction: column;
+        --container-widget-width: 100%;
+        --container-widget-height: initial;
+        --container-widget-flex-grow: 0;
+        --container-widget-align-self: initial;
+        --flex-wrap-mobile: wrap;
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3bc69469.e-con {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-536dd532.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-536dd532 .elementor-heading-title {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7e8cb0b4.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-7e8cb0b4 .elementor-heading-title {
+        font-size: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-341fd37c.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-341fd37c .elementor-heading-title {
+        font-size: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5fc12999 {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-41da3650.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-41da3650 .xpro-elementor-button .xpro-button-text {
+        font-size: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-400ca708.elementor-element {
+        --align-self: flex-end;
+    }
+    .elementor-525 .elementor-element.elementor-element-4a4be0ca {
+        --gap: 30px 30px;
+        --margin-top: 0px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-30af0169 .elementor-heading-title {
+        font-size: 70px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1593a79b .elementor-heading-title {
+        font-size: 70px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c8b6b92 {
+        --flex-direction: column;
+        --container-widget-width: 100%;
+        --container-widget-height: initial;
+        --container-widget-flex-grow: 0;
+        --container-widget-align-self: initial;
+        --flex-wrap-mobile: wrap;
+        --gap: 30px 30px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00>.elementor-widget-container {
+        padding: 0px 60px 0px 60px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title {
+        margin-bottom: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title a {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-description {
+        font-size: 22px;
+        line-height: 1.5em;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558>.elementor-widget-container {
+        padding: 0px 60px 0px 60px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title {
+        margin-bottom: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title a {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-description {
+        font-size: 22px;
+        line-height: 1.5em;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f>.elementor-widget-container {
+        padding: 0px 60px 0px 60px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title {
+        margin-bottom: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title a {
+        font-size: 25px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-description {
+        font-size: 22px;
+        line-height: 1.5em;
+    }
+    .elementor-525 .elementor-element.elementor-element-1bf8456a {
+        --e-image-carousel-slides-to-show: 5;
+    }
+    .elementor-525 .elementor-element.elementor-element-1bf8456a>.elementor-widget-container {
+        padding: 20px 0px 20px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-675fa979 {
+        --padding-top: 210px;
+        --padding-bottom: 30px;
+        --padding-left: 50px;
+        --padding-right: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-527bff34 {
+        --gap: 50px 50px;
+        --margin-top: 0px;
+        --margin-bottom: 80px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-17f45b69 {
+        --grid-auto-flow: row;
+    }
+    .elementor-525 .elementor-element.elementor-element-1a44d857 {
+        --gap: 50px 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e25d1e9 .elementor-heading-title {
+        font-size: 70px;
+    }
+    .elementor-525 .elementor-element.elementor-element-2e57796a {
+        --e-con-grid-template-columns: repeat(2, 1fr);
+        --grid-auto-flow: row;
+        --margin-top: -10px;
+        --margin-bottom: 150px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5328ab19 .elementor-heading-title {
+        font-size: 70px;
+    }
+    .elementor-525 .elementor-element.elementor-element-26567518 {
+        border-width: 3px 3px 3px 3px;
+        --border-top-width: 3px;
+        --border-right-width: 3px;
+        --border-bottom-width: 3px;
+        --border-left-width: 3px;
+        --border-radius: 40px 40px 40px 40px;
+        --padding-top: 20px;
+        --padding-bottom: 20px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-787a9b2d>.elementor-widget-container {
+        margin: -160px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-787a9b2d {
+        --container-widget-width: 205px;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 205px);
+        max-width: 205px;
+        z-index: 1;
+    }
+    .elementor-525 .elementor-element.elementor-element-9757e91 {
+        --gap: 15px 15px;
+        border-width: 3px 3px 3px 3px;
+        --border-top-width: 3px;
+        --border-right-width: 3px;
+        --border-bottom-width: 3px;
+        --border-left-width: 3px;
+        --border-radius: 40px 40px 40px 40px;
+        --padding-top: 30px;
+        --padding-bottom: 30px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d25d957 {
+        --container-widget-width: 25%;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 25%);
+        max-width: 25%;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d25d957.elementor-element {
+        --align-self: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-5f3dde6f .elementor-heading-title {
+        font-size: 55px;
+        line-height: 1.3em;
+    }
+    .elementor-525 .elementor-element.elementor-element-7bdefee .elementor-heading-title {
+        font-size: 55px;
+        line-height: 1.3em;
+    }
+    .elementor-525 .elementor-element.elementor-element-6148eea0 {
+        --container-widget-width: 90%;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 90%);
+        max-width: 90%;
+    }
+    .elementor-525 .elementor-element.elementor-element-6148eea0 .elementor-heading-title {
+        font-size: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-594d13eb {
+        --gap: 18px 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button {
+        border-radius: 8px 8px 8px 8px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-media>i {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-media>svg {
+        width: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e3ef0b3 .xpro-elementor-button-media {
+        min-width: 18px;
+        height: 40px;
+        width: 40px;
+    }
+    .elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button {
+        border-radius: 8px 8px 8px 8px;
+    }
+    .elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-media>i {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-media>svg {
+        width: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-491eac89 .xpro-elementor-button-media {
+        min-width: 18px;
+        height: 40px;
+        width: 40px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button .xpro-button-text {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4ed495a2 .xpro-elementor-button {
+        border-radius: 8px 8px 8px 8px;
+        padding: 10px 20px 10px 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-78ac6c41 {
+        --justify-content: center;
+        --flex-wrap: wrap;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu .elementor-item {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-525 .elementor-element.elementor-element-24f33420 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-64f737f0 {
+        --margin-top: 15px;
+        --margin-bottom: 15px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+        --padding-top: 5px;
+        --padding-bottom: 5px;
+        --padding-left: 12px;
+        --padding-right: 12px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5f1ba3b7 {
+        --width: 25%;
+    }
+    .elementor-525 .elementor-element.elementor-element-7ee47ee7 {
+        --width: 12%;
+    }
+    .elementor-525 .elementor-element.elementor-element-50e36251 {
+        --width: 46%;
+    }
+    .elementor-525 .elementor-element.elementor-element-32c172a9 .xpro-elementor-button {
+        padding: 15px 20px 15px 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-47bd1b5f {
+        --padding-top: 30px;
+        --padding-bottom: 70px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-78f289d0 {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-78f289d0 .elementor-heading-title {
+        font-size: 18px;
+        letter-spacing: 4.1px;
+    }
+    .elementor-525 .elementor-element.elementor-element-430561fb .elementor-heading-title {
+        font-size: 4em;
+    }
+    .elementor-525 .elementor-element.elementor-element-7fa6dbdf {
+        font-size: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-27063959.elementor-element {
+        --order: -99999/* order start hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-483023c6 .ctc-with-icon {
+        gap: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5a4f9323 .ctc-with-icon {
+        gap: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-44ba6562 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-44ba6562 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-49938280 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-27c52101 {
+        --width: 81%;
+    }
+    .elementor-525 .elementor-element.elementor-element-d71cb7e {
+        --width: 81%;
+    }
+    .elementor-525 .elementor-element.elementor-element-13886bb3>.elementor-widget-container {
+        margin: 20px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-13886bb3.elementor-element {
+        --order: 99999/* order end hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42>.elementor-widget-container {
+        margin: 10px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42.elementor-element {
+        --order: 99999/* order end hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-with-icon {
+        gap: 50px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1ca04950>.elementor-widget-container {
+        margin: 15px 0px 0px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1ca04950.elementor-element {
+        --order: 99999/* order end hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-121ea9f5.e-con {
+        --order: 99999/* order end hack */
+        ;
+    }
+    .elementor-525 .elementor-element.elementor-element-51d6f636 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-51d6f636 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-24e25433 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e903600 {
+        --e-image-carousel-slides-to-show: 4;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e903600>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+        padding: 10px 0px 5px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-2a2ca06d {
+        --padding-top: 50px;
+        --padding-bottom: 100px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-3382f5bb img {
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-536dd532 .elementor-heading-title {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7e8cb0b4 {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-7e8cb0b4 .elementor-heading-title {
+        font-size: 40px;
+        line-height: 1.3em;
+    }
+    .elementor-525 .elementor-element.elementor-element-341fd37c {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-341fd37c .elementor-heading-title {
+        font-size: 40px;
+        line-height: 1.3em;
+        -webkit-text-stroke-width: 2px;
+        stroke-width: 2px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5fc12999 {
+        font-size: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4a4be0ca {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-30af0169 .elementor-heading-title {
+        font-size: 40px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1593a79b .elementor-heading-title {
+        font-size: 40px;
+        -webkit-text-stroke-width: 2px;
+        stroke-width: 2px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00>.elementor-widget-container {
+        padding: 0px 30px 0px 30px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title {
+        margin-bottom: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-title a {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-b89cc00 .elementor-icon-box-description {
+        font-size: 16px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558>.elementor-widget-container {
+        padding: 0px 30px 0px 30px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title {
+        margin-bottom: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-title a {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-e8fe558 .elementor-icon-box-description {
+        font-size: 16px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f>.elementor-widget-container {
+        padding: 0px 30px 0px 30px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title {
+        margin-bottom: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title,
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-title a {
+        font-size: 18px;
+    }
+    .elementor-525 .elementor-element.elementor-element-66bc8a1f .elementor-icon-box-description {
+        font-size: 16px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1bf8456a {
+        --e-image-carousel-slides-to-show: 4;
+    }
+    .elementor-525 .elementor-element.elementor-element-1bf8456a>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+        padding: 10px 0px 5px 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-675fa979 {
+        --margin-top: -35px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+        --padding-top: 100px;
+        --padding-bottom: 20px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-527bff34 {
+        --margin-top: 0px;
+        --margin-bottom: 60px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-17f45b69 {
+        --e-con-grid-template-columns: repeat(1, 1fr);
+        --grid-auto-flow: row;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-5da178a0 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1e25d1e9 .elementor-heading-title {
+        font-size: 3em;
+    }
+    .elementor-525 .elementor-element.elementor-element-2e57796a {
+        --e-con-grid-template-columns: repeat(1, 1fr);
+        --grid-auto-flow: row;
+        --margin-top: 0px;
+        --margin-bottom: 20px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-176d7d90 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-176d7d90 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4454d1e3 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-4454d1e3 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-33c546c3 {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button {
+        width: 100%;
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-33c546c3 .xpro-elementor-button .xpro-button-text {
+        font-size: 22px;
+    }
+    .elementor-525 .elementor-element.elementor-element-5328ab19 .elementor-heading-title {
+        font-size: 40px;
+        line-height: 1.3em;
+        -webkit-text-stroke-width: 2px;
+        stroke-width: 2px;
+    }
+    .elementor-525 .elementor-element.elementor-element-26567518 {
+        --gap: 0px 0px;
+        --border-radius: 20px 20px 20px 20px;
+        --margin-top: 150px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+        --padding-top: 20px;
+        --padding-bottom: 20px;
+        --padding-left: 10px;
+        --padding-right: 10px;
+    }
+    .elementor-525 .elementor-element.elementor-element-787a9b2d {
+        --container-widget-width: 100%;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 100%);
+        max-width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-787a9b2d img {
+        max-width: 280px;
+    }
+    .elementor-525 .elementor-element.elementor-element-9757e91:not(.elementor-motion-effects-element-type-background),
+    .elementor-525 .elementor-element.elementor-element-9757e91>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-size: cover;
+    }
+    .elementor-525 .elementor-element.elementor-element-9757e91 {
+        --border-radius: 20px 20px 20px 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d25d957 {
+        --container-widget-width: 50%;
+        --container-widget-flex-grow: 0;
+        width: var( --container-widget-width, 50%);
+        max-width: 50%;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d25d957 img {
+        width: 100%;
+    }
+    .elementor-525 .elementor-element.elementor-element-5f3dde6f .elementor-heading-title {
+        font-size: 40px;
+    }
+    .elementor-525 .elementor-element.elementor-element-7bdefee .elementor-heading-title {
+        font-size: 40px;
+        -webkit-text-stroke-width: 2px;
+        stroke-width: 2px;
+    }
+    .elementor-525 .elementor-element.elementor-element-6148eea0 .elementor-heading-title {
+        font-size: 16px;
+        line-height: 1.7em;
+    }
+    .elementor-525 .elementor-element.elementor-element-594d13eb {
+        --width: 98%;
+        --gap: 10px 10px;
+        --margin-top: 20px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-78ac6c41 {
+        --padding-top: 10px;
+        --padding-bottom: 10px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu .elementor-item {
+        font-size: 18px;
+        line-height: 1.7em;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main .elementor-item {
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 {
+        --e-nav-menu-horizontal-menu-item-margin: calc( 0px / 2);
+    }
+    .elementor-525 .elementor-element.elementor-element-4c499297 .elementor-nav-menu--main:not(.elementor-nav-menu--layout-horizontal) .elementor-nav-menu>li:not(:last-child) {
+        margin-bottom: 0px;
+    }
+    .elementor-525 .elementor-element.elementor-element-18b7f7ad {
+        text-align: center;
+    }
+    .elementor-525 .elementor-element.elementor-element-18b7f7ad .elementor-heading-title {
+        line-height: 1.5em;
+    }
+}
+
+@media(max-width:1500px) and (min-width:768px) {
+    .elementor-525 .elementor-element.elementor-element-5f1ba3b7 {
+        --width: 20%;
+    }
+    .elementor-525 .elementor-element.elementor-element-7ee47ee7 {
+        --width: 47.08%;
+    }
+    .elementor-525 .elementor-element.elementor-element-50e36251 {
+        --width: 31%;
+    }
+    .elementor-525 .elementor-element.elementor-element-1d977d07 {
+        --width: 55%;
+    }
+    .elementor-525 .elementor-element.elementor-element-27c52101 {
+        --width: 50%;
+    }
+    .elementor-525 .elementor-element.elementor-element-d71cb7e {
+        --width: 50%;
+    }
+}
+
+@media(min-width:1501px) {
+    .elementor-525 .elementor-element.elementor-element-24f33420:not(.elementor-motion-effects-element-type-background),
+    .elementor-525 .elementor-element.elementor-element-24f33420>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-attachment: scroll;
+    }
+    .elementor-525 .elementor-element.elementor-element-2a2ca06d:not(.elementor-motion-effects-element-type-background),
+    .elementor-525 .elementor-element.elementor-element-2a2ca06d>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-attachment: scroll;
+    }
+    .elementor-525 .elementor-element.elementor-element-675fa979:not(.elementor-motion-effects-element-type-background),
+    .elementor-525 .elementor-element.elementor-element-675fa979>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-attachment: scroll;
+    }
+}
+
+/* Start custom CSS for container, class: .elementor-element-64f737f0 */
+
+@media only screen and (min-width: 768px) and (max-width: 1200px) {
+    .elementor-10 .elementor-element.elementor-element-60836d5 {
+        --width: 10%;
+    }
+    .elementor-10 .elementor-element.elementor-element-03c7b09 {
+        --width: 20%;
+    }
+    .elementor-10 .elementor-element.elementor-element-cde9f4d {
+        --width: 70%;
+    }
+    .elementor-10 .elementor-element.elementor-element-41c0176 {
+        --width: 100%;
+    }
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for ctc_copy_button, class: .elementor-element-3e5e0d42 */
+
+@media screen and (max-width: 767px) {
+    .elementor-525 .elementor-element.elementor-element-3e5e0d42 .ctc-button-text {
+        max-width: 200px;
+        overflow: hidden;
+    }
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for image-carousel, class: .elementor-element-1e903600 */
+
+@media screen and (min-width: 1024px) {
+    .elementor-525 .elementor-element.elementor-element-1e903600 img {
+        max-width: 180px;
+    }
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for icon-box, class: .elementor-element-b89cc00 */
+
+.pscrd {
+    position: absolute;
+    top: 40%
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for icon-box, class: .elementor-element-e8fe558 */
+
+.pscrd {
+    position: absolute;
+    top: 40%
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for icon-box, class: .elementor-element-66bc8a1f */
+
+.pscrd {
+    position: absolute;
+    top: 40%
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for image-carousel, class: .elementor-element-1bf8456a */
+
+@media screen and (min-width: 1024px) {
+    .elementor-525 .elementor-element.elementor-element-1bf8456a img {
+        max-width: 180px;
+    }
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for gallery, class: .elementor-element-14b3135e */
+
+.elementor-525 .elementor-element.elementor-element-14b3135e .e-gallery-item {
+    padding: 5px;
+}
+
+/* End custom CSS */
+
+/* Start custom CSS for xpro-button, class: .elementor-element-491eac89 */
+
+.xpro-align-icon-left .xpro-elementor-button-media,
+.xpro-promo-box-align-left>i,
+.xpro-promo-box-align-left>svg {
+    margin-right: 0px;
+}
+
+/* End custom CSS */
+
+/* Start Custom Fonts CSS */
+
+@font-face {
+    font-family: 'Burger Free';
+    font-style: normal;
+    font-weight: normal;
+    font-display: auto;
+    src: url('/wp-content/uploads/2024/11/Burger-Free.ttf') format('truetype');
+}
+
+/* End Custom Fonts CSS */
+
+/* Start Custom Fonts CSS */
+
+@font-face {
+    font-family: 'reika';
+    font-style: normal;
+    font-weight: normal;
+    font-display: auto;
+    src: url('/wp-content/uploads/2024/11/reika.ttf') format('truetype');
+}
+
+/* End Custom Fonts CSS */
+
+/* Start Custom Fonts CSS */
+
+@font-face {
+    font-family: 'Pinky Blues';
+    font-style: normal;
+    font-weight: normal;
+    font-display: auto;
+    src: url('/wp-content/uploads/2024/11/PinkyBlues.ttf') format('truetype');
+}
+
+/* End Custom Fonts CSS */
